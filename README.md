@@ -3,8 +3,12 @@
   <p><strong>让多个大模型围绕同一议题独立发言、互相质询，并把共识与分歧讲清楚。</strong></p>
   <p><a href="https://github.com/u2tt/ai-quorum"><strong>查看源码</strong></a> &nbsp;·&nbsp; <a href="#快速开始"><strong>开始使用</strong></a></p>
   <p>
-    <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-%3E%3D3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12 或更新版本"></a>
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/u2tt/ai-quorum" alt="MIT License"></a>
+    <a href="https://github.com/u2tt/ai-quorum"><img src="https://img.shields.io/badge/Python-%3E%3D3.12-3776AB?logo=python&amp;logoColor=white&amp;style=flat-square" alt="Python 3.12 或更新版本"></a>
+    <a href="https://github.com/u2tt/ai-quorum/blob/main/LICENSE"><img src="https://img.shields.io/github/license/u2tt/ai-quorum?style=flat-square" alt="MIT License"></a>
+    <a href="https://github.com/u2tt/ai-quorum/stargazers"><img src="https://img.shields.io/github/stars/u2tt/ai-quorum?style=flat-square" alt="GitHub Stars"></a>
+    <a href="https://github.com/u2tt/ai-quorum/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/package%20manager-uv-6f5cff?style=flat-square" alt="uv"></a>
+    <img src="https://img.shields.io/badge/interfaces-CLI%20%2B%20Web-4c8bf5?style=flat-square" alt="CLI 与 Web 界面">
+    <img src="https://img.shields.io/badge/storage-SQLite-003B57?style=flat-square" alt="SQLite 本地存储">
   </p>
 </div>
 
